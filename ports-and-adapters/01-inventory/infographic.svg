@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">1. Inventory: swap the storage</title>
+  <desc id="desc">The Inventory core uses the InventoryStore port, implemented by an in-memory adapter and a JSON file adapter.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+  <rect width="1000" height="600" rx="16" fill="#f8fafc"/>
+  <text x="500" y="42" font-size="24" font-weight="700" fill="#0f172a" text-anchor="middle">1. Inventory: swap the storage</text>
+  <text x="500" y="68" font-size="15" font-weight="400" fill="#475569" text-anchor="middle">How many units are physically in the warehouse?</text>
+  <polygon points="480,92 660,150 660,410 480,468 300,410 300,150" fill="#fef3c7" stroke="#d97706" stroke-width="3" stroke-linejoin="round"/>
+  <text x="478" y="244" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">CORE</text>
+  <text x="478" y="268" font-size="20" font-weight="700" fill="#78350f" text-anchor="middle">Inventory</text>
+  <text x="478" y="294" font-size="13.5" font-weight="400" fill="#78350f" text-anchor="middle">Counts physical units</text>
+  <text x="478" y="315" font-size="13.5" font-weight="400" fill="#78350f" text-anchor="middle">Refuses empty deliveries</text>
+  <line x1="190" y1="280" x2="298" y2="280" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="20" y="252" width="170" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="105" y="277" font-size="14" font-weight="700" fill="#1e3a8a" text-anchor="middle">Delivery arrives</text>
+  <text x="105" y="296" font-size="12" font-weight="400" fill="#1e3a8a" text-anchor="middle">receive("mug", 10)</text>
+  <line x1="735" y1="280" x2="788" y2="237" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="790" y="211" width="195" height="52" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="887.5" y="234" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle">In-memory store</text>
+  <text x="887.5" y="252" font-size="12" font-weight="400" fill="#4c1d95" text-anchor="middle">gone after exit</text>
+  <line x1="735" y1="280" x2="788" y2="323" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="790" y="297" width="195" height="52" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="887.5" y="320" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle">JSON file store</text>
+  <text x="887.5" y="338" font-size="12" font-weight="400" fill="#4c1d95" text-anchor="middle">survives a restart</text>
+  <rect x="585" y="263" width="150" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="660" y="285" font-size="13" font-weight="700" fill="#14532d" text-anchor="middle">InventoryStore</text>
+  <rect x="24" y="398" width="14" height="14" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="46" y="410" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Caller</text>
+  <rect x="24" y="418" width="14" height="14" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="46" y="430" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Core</text>
+  <rect x="24" y="438" width="14" height="14" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="46" y="450" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Port</text>
+  <rect x="24" y="458" width="14" height="14" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="46" y="470" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Adapter</text>
+  <text x="24" y="490" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Arrows show who calls whom.</text>
+  <rect x="20" y="504" width="312" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="176" y="528" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">1. Load the count</text>
+  <rect x="344" y="504" width="312" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="500" y="528" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">2. Add the delivery</text>
+  <rect x="668" y="504" width="312" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="824" y="528" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">3. Save the new count</text>
+  <text x="500" y="574" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">One port, two interchangeable adapters.</text>
+</svg>

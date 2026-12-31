@@ -1,0 +1,23 @@
+{
+  "name": "ports-and-adapters",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "inventory": "node 01-inventory/demo.ts",
+    "stock": "node 02-stock/demo.ts",
+    "payments": "node 03-payments/demo.ts",
+    "notifications": "node 04-notifications/demo.ts",
+    "orders": "node 05-orders/demo.ts",
+    "app": "node 06-app/demo.ts",
+    "cli": "node 06-app/cli.ts",
+    "serve": "node 06-app/serve.ts",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

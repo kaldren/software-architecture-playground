@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">Ports and adapters in one picture</title>
+  <desc id="desc">Callers use the core through a driving port. The core calls driven ports, which adapters implement.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+  <rect width="1000" height="600" rx="16" fill="#f8fafc"/>
+  <text x="500" y="42" font-size="24" font-weight="700" fill="#0f172a" text-anchor="middle">Ports and adapters in one picture</text>
+  <text x="500" y="68" font-size="15" font-weight="400" fill="#475569" text-anchor="middle">The business rules sit in the middle and never import anything from outside.</text>
+  <polygon points="480,92 660,150 660,410 480,468 300,410 300,150" fill="#fef3c7" stroke="#d97706" stroke-width="3" stroke-linejoin="round"/>
+  <text x="478" y="233" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">CORE</text>
+  <text x="478" y="257" font-size="20" font-weight="700" fill="#78350f" text-anchor="middle">Business rules</text>
+  <text x="478" y="283" font-size="13.5" font-weight="400" fill="#78350f" text-anchor="middle">What may be sold?</text>
+  <text x="478" y="304" font-size="13.5" font-weight="400" fill="#78350f" text-anchor="middle">When do we charge?</text>
+  <text x="478" y="325" font-size="13.5" font-weight="400" fill="#78350f" text-anchor="middle">Only talks to ports</text>
+  <line x1="190" y1="235" x2="228" y2="274.6" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="20" y="207" width="170" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="105" y="232" font-size="14" font-weight="700" fill="#1e3a8a" text-anchor="middle">Web request</text>
+  <text x="105" y="251" font-size="12" font-weight="400" fill="#1e3a8a" text-anchor="middle">HTTP adapter</text>
+  <line x1="190" y1="325" x2="228" y2="285.4" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="20" y="297" width="170" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="105" y="322" font-size="14" font-weight="700" fill="#1e3a8a" text-anchor="middle">Terminal</text>
+  <text x="105" y="341" font-size="12" font-weight="400" fill="#1e3a8a" text-anchor="middle">CLI adapter</text>
+  <rect x="230" y="263" width="130" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="295" y="285" font-size="13" font-weight="700" fill="#14532d" text-anchor="middle">Driving port</text>
+  <line x1="735" y1="180" x2="788" y2="194" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="790" y="168" width="195" height="52" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="887.5" y="191" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle">Database or file</text>
+  <text x="887.5" y="209" font-size="12" font-weight="400" fill="#4c1d95" text-anchor="middle">keeps data</text>
+  <line x1="735" y1="280" x2="788" y2="280" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="790" y="254" width="195" height="52" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="887.5" y="277" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle">Payment provider</text>
+  <text x="887.5" y="295" font-size="12" font-weight="400" fill="#4c1d95" text-anchor="middle">takes money</text>
+  <line x1="735" y1="380" x2="788" y2="366" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="790" y="340" width="195" height="52" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="887.5" y="363" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle">Email or SMS</text>
+  <text x="887.5" y="381" font-size="12" font-weight="400" fill="#4c1d95" text-anchor="middle">tells customers</text>
+  <rect x="585" y="163" width="150" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="660" y="185" font-size="13" font-weight="700" fill="#14532d" text-anchor="middle">Storage port</text>
+  <rect x="585" y="263" width="150" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="660" y="285" font-size="13" font-weight="700" fill="#14532d" text-anchor="middle">Payment port</text>
+  <rect x="585" y="363" width="150" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="660" y="385" font-size="13" font-weight="700" fill="#14532d" text-anchor="middle">Message port</text>
+  <rect x="24" y="398" width="14" height="14" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="46" y="410" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Caller</text>
+  <rect x="24" y="418" width="14" height="14" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="46" y="430" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Core</text>
+  <rect x="24" y="438" width="14" height="14" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="46" y="450" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Port</text>
+  <rect x="24" y="458" width="14" height="14" rx="3" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="46" y="470" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Adapter</text>
+  <text x="24" y="490" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Arrows show who calls whom.</text>
+  <rect x="20" y="504" width="231" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="135.5" y="528" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">1. A caller asks</text>
+  <rect x="263" y="504" width="231" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="378.5" y="528" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">2. The core decides</text>
+  <rect x="506" y="504" width="231" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="621.5" y="528" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">3. A port says what is needed</text>
+  <rect x="749" y="504" width="231" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="864.5" y="528" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">4. An adapter does it</text>
+  <text x="500" y="574" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Swap anything on the outside. The middle stays the same.</text>
+</svg>
